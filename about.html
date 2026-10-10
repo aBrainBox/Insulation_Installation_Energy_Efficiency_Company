@@ -11,22 +11,30 @@
         /* About Page Specific Styles */
         
         .hero-about {
-            padding-top: 150px;
-            padding-bottom: 80px;
-            background-color: var(--bg-secondary);
+            height: 550px;
+            padding-top: 100px;
+            box-sizing: border-box;
             text-align: center;
-            min-height: 450px;
             display: flex;
             flex-direction: column;
             justify-content: center;
+            align-items: center;
+            background: url('assets/images/about.png') center/cover no-repeat;
+            position: relative;
         }
-        .hero-about-image {
-            width: 100%;
-            height: 500px;
-            object-fit: cover;
-            border-radius: var(--border-radius-lg);
-            box-shadow: var(--shadow-lg);
-            margin-bottom: 4rem;
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(135deg, rgba(0,0,0,0.6) 0%, rgba(26,79,51,0.6) 100%);
+            mix-blend-mode: multiply;
+            z-index: 1;
+        }
+        .hero-about > .container {
+            position: relative;
+            z-index: 2;
+        }
+        .hero-about h1, .hero-about p, .hero-about .eyebrow {
+            color: #fff !important;
         }
 
         /* Advanced Timeline Layout */
@@ -279,7 +287,6 @@
                 <a href="home-2.html" class="nav-link">Home 2</a>
                 <a href="about.html" class="nav-link active">About</a>
                 <a href="services.html" class="nav-link">Services</a>
-                <a href="energy-calculator.html" class="nav-link">Calculator</a>
                 <a href="pricing.html" class="nav-link">Pricing</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </div>
@@ -316,7 +323,6 @@
             <a href="home-2.html" class="nav-link">Home 2</a>
             <a href="about.html" class="nav-link active">About</a>
             <a href="services.html" class="nav-link">Services</a>
-            <a href="energy-calculator.html" class="nav-link">Calculator</a>
             <a href="pricing.html" class="nav-link">Pricing</a>
             <a href="contact.html" class="nav-link">Contact</a>
         </div>
@@ -337,16 +343,13 @@
     <main>
         <!-- Section 01: Hero -->
         <section class="hero-about">
+            <div class="hero-overlay"></div>
             <div class="container reveal">
                 <span class="eyebrow">ABOUT THERMOVA</span>
                 <h1 style="max-width: 800px; margin: 0 auto;">Building Better Comfort Through Better Insulation.</h1>
                 <p style="max-width: 600px; margin: 1.5rem auto 0; font-size: 1.125rem;">We focus on practical energy efficiency and professional insulation installation to help reduce waste and maintain consistent indoor temperatures.</p>
             </div>
         </section>
-        
-        <div class="container reveal" style="margin-top: 2rem;">
-            <img src="assets/images/about-hero.png" alt="Modern Architecture" class="hero-about-image">
-        </div>
 
         <!-- Section 02: Our Approach -->
         <section class="section-padding container">
@@ -509,7 +512,7 @@
                         <a href="index.html">Home</a>
                         <a href="about.html">About</a>
                         <a href="services.html">Services</a>
-                        <a href="energy-calculator.html">Energy Calculator</a>
+                        <a href="pricing.html">Energy Calculator</a>
                         <a href="pricing.html">Pricing</a>
                     </div>
                 </div>

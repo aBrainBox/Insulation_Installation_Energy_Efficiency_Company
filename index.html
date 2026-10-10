@@ -304,24 +304,53 @@
             .energy-story, .service-explorer, .calc-grid {
                 grid-template-columns: 1fr;
             }
-            .calc-preview .form-group label {
-                white-space: nowrap;
+            .calc-grid {
+                justify-items: center;
+                gap: 3rem;
+            }
+            .calc-grid > div {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
             }
             .calc-preview {
-                padding: 2rem 1rem;
+                padding: 2.5rem 1rem;
                 text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .calc-preview p {
+                text-align: center;
+                margin-left: auto;
+                margin-right: auto;
             }
             .calc-preview .form-group {
                 text-align: center;
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
             }
             .calc-preview .form-group input {
-                width: 85%;
+                width: 100%;
+                max-width: 320px;
                 margin: 0 auto;
                 display: block;
-                text-align: left;
+                text-align: center;
+            }
+            #home-calc-result-card {
+                margin: 0 auto;
+                width: 100%;
+                max-width: 340px;
+                box-sizing: border-box;
+                padding: 2rem 1.5rem;
             }
             #calc-estimate-btn {
-                white-space: nowrap;
+                margin: 0 auto;
+                display: flex;
+                justify-content: center;
             }
             .hero-section {
                 height: auto;
@@ -374,7 +403,6 @@
                 <a href="home-2.html" class="nav-link">Home 2</a>
                 <a href="about.html" class="nav-link">About</a>
                 <a href="services.html" class="nav-link">Services</a>
-                <a href="energy-calculator.html" class="nav-link">Calculator</a>
                 <a href="pricing.html" class="nav-link">Pricing</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </div>
@@ -414,7 +442,6 @@
             <a href="home-2.html" class="nav-link">Home 2</a>
             <a href="about.html" class="nav-link">About</a>
             <a href="services.html" class="nav-link">Services</a>
-            <a href="energy-calculator.html" class="nav-link">Calculator</a>
             <a href="pricing.html" class="nav-link">Pricing</a>
             <a href="contact.html" class="nav-link">Contact</a>
         </div>
@@ -445,7 +472,7 @@
                     <p style="font-size: 1.125rem; max-width: 500px;">Professional insulation solutions designed to reduce heat transfer, improve indoor comfort, and help lower your energy bills.</p>
                     <div style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; justify-content: center;">
                         <a href="#" class="btn btn-primary" data-modal-trigger="assessment">Get Free Assessment <i data-lucide="arrow-right"></i></a>
-                        <a href="energy-calculator.html" class="btn btn-secondary">Calculate Your Savings</a>
+                        <a href="pricing.html" class="btn btn-secondary">Calculate Your Savings</a>
                     </div>
                 </div>
 
@@ -605,7 +632,7 @@
                                 $<span id="home-calc-result">450</span>
                             </div>
                             <p style="color: rgba(255,255,255,0.8); font-size: 0.875rem; margin-bottom: 2rem;">*These figures are illustrative estimates based on simplified assumptions. Actual savings vary.</p>
-                            <a href="energy-calculator.html" class="btn btn-secondary" style="background: white; color: var(--clr-energy-green); white-space: nowrap;">Open Full Calculator</a>
+                            <a href="pricing.html" class="btn btn-secondary" style="background: white; color: var(--clr-energy-green); white-space: nowrap;">Open Full Calculator</a>
                         </div>
                     </div>
                 </div>
@@ -664,7 +691,7 @@
                         <a href="index.html">Home</a>
                         <a href="about.html">About</a>
                         <a href="services.html">Services</a>
-                        <a href="energy-calculator.html">Energy Calculator</a>
+                        <a href="pricing.html">Energy Calculator</a>
                         <a href="pricing.html">Pricing</a>
                     </div>
                 </div>

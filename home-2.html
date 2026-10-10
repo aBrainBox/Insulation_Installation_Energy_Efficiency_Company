@@ -14,25 +14,26 @@
         .hero-split {
             display: flex;
             min-height: 100vh;
+            background: url('assets/images/home2-hero.png') center/cover no-repeat;
+            position: relative;
         }
         .hero-split-text {
             flex: 1;
             display: flex;
             flex-direction: column;
             justify-content: center;
-            padding: 5% 10%;
-            background-color: var(--bg-primary);
-        }
-        .hero-split-image {
-            flex: 1;
+            align-items: center;
+            text-align: center;
+            padding: 12% 10% 5% 10%;
             position: relative;
-            background: url('assets/images/home2-hero.png') center/cover no-repeat;
+            z-index: 2;
         }
         .hero-thermal-overlay {
             position: absolute;
             top: 0; left: 0; width: 100%; height: 100%;
-            background: linear-gradient(135deg, rgba(26,79,51,0.4) 0%, rgba(164,211,52,0.1) 100%);
+            background: linear-gradient(135deg, rgba(0,0,0,0.6) 0%, rgba(26,79,51,0.6) 100%);
             mix-blend-mode: multiply;
+            z-index: 1;
         }
         
         /* Section 2: Before / After */
@@ -294,8 +295,6 @@
 
 
         @media (max-width: 1024px) {
-            .hero-split { flex-direction: column; }
-            .hero-split-image { min-height: 400px; }
             .editorial-grid { grid-template-columns: 1fr; gap: 4rem; }
             .img-overlap-wrapper { height: 400px; }
             .dashboard-grid { grid-template-columns: 1fr 1fr; }
@@ -338,7 +337,6 @@
                 <a href="home-2.html" class="nav-link active">Home 2</a>
                 <a href="about.html" class="nav-link">About</a>
                 <a href="services.html" class="nav-link">Services</a>
-                <a href="energy-calculator.html" class="nav-link">Calculator</a>
                 <a href="pricing.html" class="nav-link">Pricing</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </div>
@@ -375,7 +373,6 @@
             <a href="home-2.html" class="nav-link active">Home 2</a>
             <a href="about.html" class="nav-link">About</a>
             <a href="services.html" class="nav-link">Services</a>
-            <a href="energy-calculator.html" class="nav-link">Calculator</a>
             <a href="pricing.html" class="nav-link">Pricing</a>
             <a href="contact.html" class="nav-link">Contact</a>
         </div>
@@ -396,16 +393,14 @@
     <main>
         <!-- Section 01: Hero Split -->
         <section class="hero-split">
+            <div class="hero-thermal-overlay"></div>
             <div class="hero-split-text reveal">
-                <span class="eyebrow">HIGH PERFORMANCE BUILDINGS</span>
-                <h1 style="font-size: clamp(3rem, 6vw, 5rem);">Energy Efficiency,<br>Engineered for Comfort.</h1>
-                <p style="font-size: 1.125rem; margin-top: 1rem; max-width: 500px;">Advanced thermal barriers and professional insulation installation for modern homes and commercial spaces.</p>
+                <span class="eyebrow" style="color: #fff;">HIGH PERFORMANCE BUILDINGS</span>
+                <h1 style="font-size: clamp(3rem, 6vw, 5rem); color: #fff;">Energy Efficiency,<br>Engineered for Comfort.</h1>
+                <p style="font-size: 1.125rem; margin-top: 1rem; max-width: 500px; color: rgba(255,255,255,0.9);">Advanced thermal barriers and professional insulation installation for modern homes and commercial spaces.</p>
                 <div style="margin-top: 2rem;">
                     <a href="#" class="btn btn-primary" data-modal-trigger="assessment">Start Your Assessment <i data-lucide="arrow-right"></i></a>
                 </div>
-            </div>
-            <div class="hero-split-image reveal card-3d">
-                <div class="hero-thermal-overlay"></div>
             </div>
         </section>
 
@@ -572,7 +567,7 @@
                         <a href="index.html">Home</a>
                         <a href="about.html">About</a>
                         <a href="services.html">Services</a>
-                        <a href="energy-calculator.html">Energy Calculator</a>
+                        <a href="pricing.html">Energy Calculator</a>
                         <a href="pricing.html">Pricing</a>
                     </div>
                 </div>
